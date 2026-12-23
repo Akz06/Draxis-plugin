@@ -1,0 +1,12 @@
+{
+  "name": "draxis",
+  "version": "0.1.0",
+  "description": "Plan, build, review and deploy Zoho Creator apps: a requirement becomes a Blueprint you approve, then compiled Deluge Script, then a reviewed push. Needs Zoho's official Creator plugin.",
+  "author": { "name": "DRAXIS team" },
+  "keywords": ["zoho", "creator", "deluge", "blueprint", "draxis"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DRAXIS",
+    "shortDescription": "Plan, build and review Zoho Creator apps"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "draxis",
+  "description": "DRAXIS, the Zoho Creator app builder.",
+  "owner": { "name": "DRAXIS team" },
+  "plugins": [
+    {
+      "name": "draxis",
+      "source": "./plugins/draxis",
+      "description": "Plan, build, review and deploy Zoho Creator apps with DRAXIS."
+    }
+  ]
+}

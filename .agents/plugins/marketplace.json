@@ -1,0 +1,12 @@
+{
+  "name": "draxis",
+  "interface": { "displayName": "DRAXIS" },
+  "plugins": [
+    {
+      "name": "draxis",
+      "source": { "source": "local", "path": "./plugins/draxis" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
